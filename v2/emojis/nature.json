@@ -24,7 +24,7 @@
     "\uE012": ["uranus"],
     "\uE013": ["neptune"],
     "\uE014": ["pluto"],
-    "\uE015": ["sunny", "sun"],
+    "\u0000": [],
     "\u0000": [],
     "\u0000": [],
 
@@ -44,15 +44,24 @@
     "\uE024": ["leaf"],
     "\uE025": ["rock", "boulder"],
     "\uE026": ["wilted_rose", "wilted_flower"],
-    "\u0000": [],
+    "\uE027": ["snowflake"],
 	 
     "\uE028": ["blackhole"],
-	 "\uE029":{"names":["blackhole_color"],"color":"00ff00"},
+    "\uE029": {"names":["blackhole_color"],"color":"00ff00"},
     "\u0000": [],
     "\u0000": [],
     "\u0000": [],
     "\u0000": [],
-    "\u0000": [],
-    "\u0000": []
+    "\uE02E": ["partly_cloudy_night"],
+    "\uE02F": ["scattered_showers_night","moon_rain_cloud"],
+    
+    "\uE030": ["sunny", "sun"],
+    "\uE031": ["partly_sunny","partly_cloudy"],
+    "\uE032": ["cloud"],
+    "\uE033": ["white_sun_rain_cloud","scattered_showers"],
+    "\uE034": ["cloud_rain","rainy"],
+    "\uE035": ["thunder_cloud_rain","thundering"],
+    "\uE036": ["cloud_lightning","lightning"],
+    "\uE037": ["cloud_snow","snowy"]
   }
 }

@@ -27,9 +27,9 @@
 	 "\uE017": {"names":["gift_ribbon"],"color":"dd3858"},
 	 "\uE018": ["snowman"],
 	 "\uE019": ["snowman2"],
-	 "\uE01A": ["cloud"],
-	 "\uE01B": ["cloud_snow"],
-	 "\uE01C": ["snowflake"],
+	 "\u0000": [],
+	 "\u0000": [],
+	 "\u0000": [],
 	 "\uE01F": {"names":["gift_box"],"color":"ffe1b4"}
   }
 }
