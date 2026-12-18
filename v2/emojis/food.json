@@ -35,6 +35,6 @@
     "\uE01C": ["popcorn"],
     "\uE01D": ["lollipop"],
     "\uE01E": ["beer", "🍺"],
-    "\uE01F": ["candy_cane"]
+    "\u0000": []
   }
 }
