@@ -53,6 +53,24 @@
     "\u0000": [],
     "\u0000": [],
     "\u0000": [],
+    "\u0000": [],
+
+    "\uE030": ["partly_sunny","partly_cloudy"],
+    "\uE031": ["white_sun_rain_cloud","scattered_showers"],
+    "\uE032": ["cloud_rain","rainy"],
+    "\uE033": ["thunder_cloud_rain","thundering"],
+    "\uE034": ["cloud_lightning","lightning"],
+    "\uE035": ["tornado"],
+    "\u0000": [],
+    "\u0000": [],
+
+    "\uE038": ["partly_cloudy_night"],
+    "\uE039": ["scattered_showers_night","moon_rain_cloud"],
+    "\uE03A": ["cyclone","hurricane"],
+    "\u0000": [],
+    "\u0000": [],
+    "\u0000": [],
+    "\u0000": [],
     "\u0000": []
   }
 }
