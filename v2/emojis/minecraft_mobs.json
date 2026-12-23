@@ -105,9 +105,17 @@
     "\uE05A": ["mcm_parched"],
     "\uE05B": ["mcm_zombie_nautilus"],
     "\uE05C": ["mcm_zombie_nautilus_coral"],
-    "\u0000": [],
+    "\uE05D": ["mcm_alex","alex"],
+    "\uE05E": ["mcm_ari","ari"],
+    "\uE05F": ["mcm_efe","efe"],
+
+    "\uE060": ["mcm_kai","kai"],
+    "\uE061": ["mcm_makena","makena"],
+    "\uE062": ["mcm_noor","noor"],
+    "\uE063": ["mcm_steve","steve"],
+    "\uE064": ["mcm_sunny","sunny"],
+    "\uE065": ["mcm_zuri","zuri"],
     "\u0000": [],
     "\u0000": []
-    
   }
 }
