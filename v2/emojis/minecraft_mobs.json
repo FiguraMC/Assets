@@ -89,7 +89,7 @@
     "\uE04C": ["mcm_witch"],
     "\uE04D": ["mcm_wither_skeleton", "mcb_wither_skeleton_skull", "mcb_wither_skeleton_wall_skull"],
     "\uE04E": ["mcm_zoglin", "mcm_zombie_hoglin"],
-    "\uE04F": ["mcm_zombie", "mcm_baby_zombie", "mcb_zombie_head", "mcb_zombie_wall_head"],
+    "\uE04F": ["mcm_zombie", "mcm_baby_zombie", "mcb_zombie_head", "mcb_zombie_wall_head", "mcm_giant"],
 
     "\uE050": ["mcm_zombie_villager"],
     "\uE051": ["mcm_ender_dragon", "mcm_dragon", "mcb_dragon_head", "mcb_dragon_wall_head"],
