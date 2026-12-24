@@ -51,8 +51,8 @@
     "\uE02A": ["chrome"],
     "\uE02B": ["edge"],
     "\uE02C": ["internet_explorer","ie"],
-    "\u0000": [],
-    "\u0000": [],
+    "\uE02D": ["safari"],
+    "\uE02E": ["fluxer"],
     "\u0000": []
   }
 }
