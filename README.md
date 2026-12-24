@@ -25,6 +25,7 @@ There are a few guidelines you must follow when creating an emoji:
 - **Existing emojis:** Do not move, remove, sort, or otherwise change the aliases, category, or unicode character of existing emojis.
 - **Color palette:** Figura emojis should follow the color palette [v2/palette/palette.png](v2/palette/palette.png). You do not need to follow the palette if you are making a portrait.
 - **Portraits:** In order to have your portrait added, you must be a Figura donator.
+- **Portrait Aliases:** Portrait emojis can have at most only 3 aliases: Username, Username 2 if applicable, Nickname/Shortened username. Some exceptions may be made with discretion from the Artist Team.
 
 Navigate to [v2/textures/font/emojis](v2/textures/font/emojis) and find the category you want to add emojis to. You can run `/figura emojis <category>` in-game to view all the emojis that currently exist.
 
