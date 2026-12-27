@@ -94,7 +94,7 @@
     "\uE050": ["pooltoy_valve"],
     "\uE051": ["telephone"],
     "\uE052": ["cellphone", "mobile_phone", "iphone"],
-    "\uE053": ["zip", "rar", "7z", "tar.gz"],
+    "\uE053": ["zip", "rar", "7z", "tar_gz"],
     "\uE054": ["json"],
     "\uE055": ["sh"],
     "\u0000": [],
