@@ -53,6 +53,15 @@
     "\uE02C": ["internet_explorer","ie"],
     "\uE02D": ["safari"],
     "\uE02E": ["fluxer"],
-    "\u0000": []
+    "\u0000": [],
+    
+    "\uE030": ["windows","microsoft","microslop"],
+    "\uE031": ["macos","finder"],
+    "\uE032": ["arch","i_use_arch_btw"],
+    "\uE033": ["ubuntu"],
+    "\uE034": ["linux_mint"],
+    "\uE035": ["debian"],
+    "\uE036": ["fedora"],
+    "\uE037": ["bazzite"]
   }
 }
