@@ -13,7 +13,7 @@
     "\uE008": ["volume_0", "volume_mute", "mute"],
     "\uE009": ["volume_1"],
     "\uE00A": ["volume_2"],
-    "\uE00B": ["volume_3"],
+    "\uE00B": ["volume_3","mp3","ogg","flac","wav"],
     "\uE00C": ["brightness_low"],
     "\uE00D": ["brightness_high"],
     "\uE00E": ["cursor_1", "mouse_1"],
