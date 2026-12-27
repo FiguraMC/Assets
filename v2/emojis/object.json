@@ -94,11 +94,8 @@
     "\uE050": ["pooltoy_valve"],
     "\uE051": ["telephone"],
     "\uE052": ["cellphone", "mobile_phone", "iphone"],
-    "\uE053": ["zip", "rar", "7z", "tar_gz"],
-    "\uE054": ["json","nbt"],
-    "\uE055": ["sh"],
-    "\uE056": ["film","mp4","mkv","mov"],
     "\uE053": ["zip", "file_zip", "file_rar", "file_7z", "file_tar_gz"],
+    "\uE054": ["file_json","file_nbt"],
     "\uE055": ["file_sh"],
     "\uE056": ["film","file_mp4","file_mkv","file_mov"],
     "\u0000": []
