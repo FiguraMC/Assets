@@ -7,7 +7,7 @@
     "\uE003": ["notepad"],
     "\uE004": ["aseprite", "ase"],
     "\uE005": ["paint_dot_net", "paitn_dot_net", "pdn"],
-    "\uE006": ["blockbench"],
+    "\uE006": ["blockbench","bbmodel"],
     "\uE007": ["vim"],
 
     "\uE008": ["neovim", "nvim"],
@@ -20,10 +20,10 @@
     "\u0000": [],
 
     "\uE010": ["c"],
-    "\uE011": ["python"],
+    "\uE011": ["python","py"],
     "\uE012": ["lua"],
-    "\uE013": ["java"],
-    "\uE014": ["rust"],
+    "\uE013": ["java","class","jar"],
+    "\uE014": ["rust","rs"],
     "\u0000": [],
     "\u0000": [],
     "\u0000": [],
