@@ -5,9 +5,9 @@
     "\uE001": ["sublime_text"],
     "\uE002": ["notepad++"],
     "\uE003": ["notepad"],
-    "\uE004": ["aseprite", "ase"],
-    "\uE005": ["paint_dot_net", "paitn_dot_net", "pdn"],
-    "\uE006": ["blockbench"],
+    "\uE004": ["aseprite", "ase", "file_ase", "file_aseprite"],
+    "\uE005": ["paint_dot_net", "paitn_dot_net", "pdn", "file_pdn"],
+    "\uE006": ["blockbench","file_bbmodel"],
     "\uE007": ["vim"],
 
     "\uE008": ["neovim", "nvim"],
@@ -20,11 +20,11 @@
     "\u0000": [],
 
     "\uE010": ["c"],
-    "\uE011": ["python"],
-    "\uE012": ["lua"],
-    "\uE013": ["java"],
-    "\uE014": ["rust"],
-    "\u0000": [],
+    "\uE011": ["python","file_py"],
+    "\uE012": ["lua","file_lua"],
+    "\uE013": ["java","file_java","file_class","file_jar"],
+    "\uE014": ["rust","file_rs"],
+    "\uE015": ["blender","file_blend"],
     "\u0000": [],
     "\u0000": [],
 
@@ -53,6 +53,15 @@
     "\uE02C": ["internet_explorer","ie"],
     "\uE02D": ["safari"],
     "\uE02E": ["fluxer"],
-    "\u0000": []
+    "\u0000": [],
+    
+    "\uE030": ["windows","microsoft"],
+    "\uE031": ["macos","finder"],
+    "\uE032": ["arch","i_use_arch_btw"],
+    "\uE033": ["ubuntu"],
+    "\uE034": ["linux_mint"],
+    "\uE035": ["debian"],
+    "\uE036": ["fedora"],
+    "\uE037": ["bazzite"]
   }
 }

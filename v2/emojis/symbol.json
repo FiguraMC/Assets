@@ -13,7 +13,7 @@
     "\uE008": ["volume_0", "volume_mute", "mute"],
     "\uE009": ["volume_1"],
     "\uE00A": ["volume_2"],
-    "\uE00B": ["volume_3"],
+    "\uE00B": ["volume_3","file_mp3","file_ogg","file_flac","file_wav"],
     "\uE00C": ["brightness_low"],
     "\uE00D": ["brightness_high"],
     "\uE00E": ["cursor_1", "mouse_1"],
@@ -80,6 +80,15 @@
     "\uE044": ["upvote", "lgtm", "figura_upvote"],
     "\uE045": ["downvote", "figura_downvote"],
     "\uE046": ["lucky_7", "gamble"],
-    "\uE047": ["back"]
+    "\uE047": ["back"],
+    
+    "\uE048": ["link","file_lnk","file_desktop"],
+    "\u0000": [],
+    "\u0000": [],
+    "\u0000": [],
+    "\u0000": [],
+    "\u0000": [],
+    "\u0000": [],
+    "\u0000": []
   }
 }
